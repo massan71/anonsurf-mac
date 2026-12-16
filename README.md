@@ -89,3 +89,11 @@ The menu shows the exit IP and when it was last verified. From the menu you can 
 ## After a reboot
 
 pf rules and Tor don't survive a reboot, but the proxy and DNS settings do. That leaves the Mac offline until you run `sudo anonsurf-mac stop`, or click **Repair** in the menu bar app.
+
+## License
+
+Copyright (C) 2026 Max Sangalli
+
+AnonSurf for macOS is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License version 2, the same license as [ParrotSec/anonsurf](https://github.com/ParrotSec/anonsurf). It is distributed WITHOUT ANY WARRANTY; see [LICENSE](LICENSE) for the full text.
+
+This is an independent reimplementation for macOS and shares no code with ParrotSec's anonsurf.
